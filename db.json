@@ -1,0 +1,60 @@
+{
+  "users": [
+    {
+      "id": "stu1",
+      "username": "student1",
+      "password": "password",
+      "name": "Student One",
+      "role": "student"
+    }
+  ],
+  "academic": [
+    {
+      "id": "a1",
+      "studentId": "stu1",
+      "title": "Math Midterm",
+      "score": 78,
+      "max": 100,
+      "date": "2025-11-01"
+    },
+    {
+      "id": "Rdy67Wzay3-396PkJGuRO",
+      "studentId": "stu1",
+      "title": "math",
+      "score": 50,
+      "max": 100,
+      "date": "2025-12-07"
+    }
+  ],
+  "sports": [
+    {
+      "id": "s1",
+      "studentId": "stu1",
+      "event": "Basketball - Intercollege",
+      "position": "2nd",
+      "date": "2025-03-15"
+    },
+    {
+      "id": "YxRYIn4mnRrNgqymSpro0",
+      "studentId": "stu1",
+      "event": "cricket",
+      "position": "batter",
+      "date": "2025-11-28"
+    },
+    {
+      "id": "iQPtsMjulJYtc7KRGdEs5",
+      "studentId": "stu1",
+      "event": "",
+      "position": "",
+      "date": ""
+    },
+    {
+      "id": "zeyFtF2JH_L3hr5CjMr4y",
+      "studentId": "stu1",
+      "event": "Cricket",
+      "position": "Bowler",
+      "date": "2025-12-07"
+    }
+  ],
+  "rubrics": []
+}
